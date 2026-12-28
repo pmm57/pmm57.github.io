@@ -62,8 +62,73 @@
         To comply with the data usage agreement that I have with NLA this tool only stores Trove metadata and user generated metadata.</br>
         As a consequence a Trove User Id is mandatory and the NLA Trove website and api's must be available for the tool to function.
     </p>
+    <h3>Trove functionality overview</h3>
+    <p>
+        To support users need to organise articles the Trove user interface provides the ability to create lists and to link articles.</br>
+        To document why a user has created a list the Trove user interface supports a description field for each list.</br>
+        To document why a user has added an article to a list there is a description field.</br>
+        Lastly on a newspapper article page, where users can correct article text, there is also the ability to add a comment.</br>
+        All this user provided information requires the use of a Trove User Id.</br>
+        This tool also requires a Trove User Id so that it can access this information to include in its user interface.
+    </p>
+    <h3>Shortcomings of the Trove functionality</h3>
+    <h4>Search Issues</h4>
+    <p>
+        The Trove search interface provides a lot of functionality to filter searches but I was frustrated by two things.</br>
+        There is no ability to ignore articles that appear in a search where:
+            <ul>
+                <li>
+                    The article contains information regarding an ancestore and has been added to one of my lists. 
+                </li>
+                <li>
+                    The article does not contain information regarding an ancestor but is a false positive search results. 
+                </li>
+            </ul>
+        It would be good if these could be filtered out
+    </p>
+    <h4>Article Text Issues</h4>
+    <p>
+        The Trove interface ability to include a description for an article in a list or as an article comment is limited.</br>
+        The way Trove segments a newspaper page into articles can be too broad and an article can cover:
+            <ul>
+                <li>
+                    Information for other persons. Especially births, deaths and marriages
+                </li>
+                <li>
+                    Information on multiple events where only one is related to an ancestor
+                </li>
+            </ul>
+        Initially I attempted to use the available description fields but it became to cumbersome and hard to maintain.</br>
+        It would be good If I could highlight the text of interest and have Trove save text markers to dynamically extract the 
+        text as a desciprion. This would also support future text corrections.
+    </p>
+    <h4>List Issues</h4>
+    <p>
+        The Trove interface ability to link articles to lists didn't meet my needs in the following ways:
+        <ul>
+            <li>
+                <b>Linking an Article to Multiple Lists</b></br>
+                    Many articles have information that mentions more than one ancestor. Initially I created seperate lists
+                    for each ancestor and linked an article to multiple lists. This became unmanagable.</br>
+                    It would be nice if I could use ancestor geneology information of relationships between people to create 
+                    links between lists that represented these relationships. Then a link to one list of the primary ancestor 
+                    mentioned in the article can be accessed from any related individual
+            </li>
+            <li>
+                <b>Article order in a List</b></br>
+                    The default order of articles when listed on a list page is the order they were added in. 
+                    This can be changed to list by the publish date of the newspaper but the publish date isn't the date of the
+                    event referenced in the article.</br>
+                    The ability to identify an event date for an article and list by that date would support producing an ancestor life story
+                    by event date.
+            </li>
+        </ul>
+        The search issue was the initial impetus for creating this tool but it became clear that to share this information
+        a life story overview wouldbe more useful then sending a link to a Trove List
+    </p>
     <h2>Tool Functionality</h2>
-    <p>.
+    <p>
+        .
     </p>
     <h3>Enhanced Search</h3>
     <p>.
