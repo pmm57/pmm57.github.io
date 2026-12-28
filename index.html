@@ -67,16 +67,16 @@
     <p>
         To support user article organisation the Trove user interface provides the ability to create lists and to link articles
         to them.</br>
-        Each list can have a description to document why a user has created the list and there is a description field
+        Each list can have a description to document why a user has created the list and there is a note field
         to document why a user has added an article to a list.</br>        
-        Lastly on a newspaper article page, where users can correct article text, a user specific comment can be added.</br>
+        Lastly on a newspaper article page, where users can correct article text, a user specific note can be added.</br>
         All this user provided information requires the use of a Trove User Id.</br>
         This Lifestory tool also requires a Trove User Id so that it can access this information to include in its user interface.
     </p>
     <h3>Shortcomings of the Trove functionality</h3>
     <h4>Search Issues</h4>
     <p>
-        The Trove search interface suuports adding a an article to a list and provides a lot of functionality to filter searches.</br>
+        The Trove search interface suports viewing an article found in a search and provides a lot of functionality to filter searches.</br>
         But I was frustrated by:
         <ul>
             <li>
@@ -91,13 +91,14 @@
                         from opening a page. So at times I would open the same article or miss opening an article.
                     </li>
                 </ul>
-                The user experience could be improved by providing hot keys so no cursor use is required.
+                The user experience could be improved by providing hot keys so no cursor use is required and 
+                hiding articles in a search result that have been actioned.
             </li>
             <li>
-                <b>Inability to ignore articles</b> that appear in a search:
+                <b>Inability to ignore articles</b> that appear in a search such as when:
                 <ul>
                     <li>
-                        WHen an article has already been added to one of my lists. 
+                        An article has already been added to one of my lists. 
                     </li>
                     <li>
                         The article is a false positive search results and does not contain information regarding an ancestor. 
@@ -109,7 +110,7 @@
     </p>
     <h4>Article Text Issues</h4>
     <p>
-        The Trove interface ability to include a description for an article in a list or as an article comment is limited.
+        The Trove interface ability to include a note for an article in a list or as a direct article note is limited.
         <ul>
             <li>
                 <b>Article segmentation</b> of a newspaper page into articles can be too broad and an article can cover:
@@ -127,14 +128,14 @@
                 <b>Description field limitations</b> make them cumbersome to maintain:
                 <ul>
                     <li>
-                        Initially I attempted to use the lists article description field to hold the text from the
+                        Initially I attempted to use the lists article note field to hold the text from the
                         article that I wanted to refer to. This meant operating between two pages and it became cumbersome and
                         hard to maintain, especially if article text was corrected after I had copied it.</br>
                         It would be good if I could highlight the text of interest and have Trove save text markers to dynamically
                         extract the text as a description. This would automatically support future text corrections.
                     </li>
                     <li>
-                        As there is only one description field per article in a list the creation of a short summary made maintaining
+                        As there is only one note field per article in a list the creation of a short summary made maintaining
                         the information in that field even more cumbersome.
                     </li>
                 </ul>
@@ -150,7 +151,7 @@
                     Many articles have information that mention more than one ancestor. Initially I created seperate lists
                     for each ancestor and linked an article to multiple lists. This became unmanagable.</br>
                     It would be nice if I could use ancestor geneology information of relationships between people to create 
-                    links between lists that represented these relationships. Then a link to one list of the primary ancestor 
+                    links between lists that represented these relationships. Then a link to one list of the primary family ancestor 
                     mentioned in the article can be accessed from any related individual.
             </li>
             <li>
@@ -158,8 +159,8 @@
                     The default order of articles when listed on a list page is the order they were added in. 
                     This can be changed to list by the publish date of the newspaper but the publish date isn't the date of the
                     event referenced in the article.</br>
-                    The ability to identify an event date for an article and list by that date would support producing an ancestor life story
-                    by event date.
+                    The ability to identify an event date for an article and list by that date would support producing an 
+                    family ancestor life story by event date.
             </li>
         </ul>
         The search issue was the initial impetus for creating this tool but it became clear that to share this information
