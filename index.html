@@ -5,7 +5,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Ancestor Life Story</title>
+    <title>Ancestor Newspaper Lifestory</title>
 
     <style>
         body {
@@ -22,7 +22,7 @@
             padding-bottom: 20px;
         }
 
-        h1 {
+        h1,h2,h3,h4 {
             color: #245580;
         }
 
@@ -39,10 +39,11 @@
 <body>
 
 <header>
-    <h1>Newspaper Ancestor Articles</h1>
+    <h1>Ancestor Newspaper Lifestory</h1>
 
     <p>
-        Exploring historical digitised newspapers held in the National Library of Australia Trove for references to my ancestors to create a historical life story.
+        Exploring historical digitised newspapers held in the National Library of Australia Trove for references to my ancestors
+        to create a newspaper life story.
     </p>
 
     <nav>
@@ -59,48 +60,86 @@
     <h2>Overview</h2>
     <p>
         The National Library of Australia (NLA) imposes strict limitations on how the digitised newspaper data in Trove can be used externally.</br>
-        To comply with the data usage agreement that I have with NLA this tool only stores Trove metadata and user generated metadata.</br>
+        To comply with the data usage agreement that I have with NLA the life story tool only stores Trove metadata and user generated metadata.</br>
         As a consequence a Trove User Id is mandatory and the NLA Trove website and api's must be available for the tool to function.
     </p>
     <h3>Trove functionality overview</h3>
     <p>
-        To support users need to organise articles the Trove user interface provides the ability to create lists and to link articles.</br>
-        To document why a user has created a list the Trove user interface supports a description field for each list.</br>
-        To document why a user has added an article to a list there is a description field.</br>
-        Lastly on a newspapper article page, where users can correct article text, there is also the ability to add a comment.</br>
+        To support user article organisation the Trove user interface provides the ability to create lists and to link articles
+        to them.</br>
+        Each list can have a description to document why a user has created the list and there is a description field
+        to document why a user has added an article to a list.</br>        
+        Lastly on a newspaper article page, where users can correct article text, a user specific comment can be added.</br>
         All this user provided information requires the use of a Trove User Id.</br>
-        This tool also requires a Trove User Id so that it can access this information to include in its user interface.
+        This Lifestory tool also requires a Trove User Id so that it can access this information to include in its user interface.
     </p>
     <h3>Shortcomings of the Trove functionality</h3>
     <h4>Search Issues</h4>
     <p>
-        The Trove search interface provides a lot of functionality to filter searches but I was frustrated by two things.</br>
-        There is no ability to ignore articles that appear in a search where:
-            <ul>
-                <li>
-                    The article contains information regarding an ancestore and has been added to one of my lists. 
-                </li>
-                <li>
-                    The article does not contain information regarding an ancestor but is a false positive search results. 
-                </li>
-            </ul>
-        It would be good if these could be filtered out
+        The Trove search interface suuports adding a an article to a list and provides a lot of functionality to filter searches.</br>
+        But I was frustrated by:
+        <ul>
+            <li>
+                <b>Cumbersome user experience</b>
+                <ul>
+                    <li>
+                        To open each article in a new tab is a right click open in new tab, and returning to search list 
+                        required a tab close, all requiring cursor activity.
+                    </li>
+                    <li>
+                        The search list didn't clearly indicate that I had dealt with an article. It relies on browser highlight
+                        from opening a page. So at times I would open the same article or miss opening an article.
+                    </li>
+                </ul>
+                The user experience could be improved by providing hot keys so no cursor use is required.
+            </li>
+            <li>
+                <b>Inability to ignore articles</b> that appear in a search:
+                <ul>
+                    <li>
+                        WHen an article has already been added to one of my lists. 
+                    </li>
+                    <li>
+                        The article is a false positive search results and does not contain information regarding an ancestor. 
+                    </li>
+                </ul>
+                It would be good if these could be filtered out from search results.
+            </li>
+        </ul>
     </p>
     <h4>Article Text Issues</h4>
     <p>
-        The Trove interface ability to include a description for an article in a list or as an article comment is limited.</br>
-        The way Trove segments a newspaper page into articles can be too broad and an article can cover:
-            <ul>
-                <li>
-                    Information for other persons. Especially births, deaths and marriages
-                </li>
-                <li>
-                    Information on multiple events where only one is related to an ancestor
-                </li>
-            </ul>
-        Initially I attempted to use the available description fields but it became to cumbersome and hard to maintain.</br>
-        It would be good If I could highlight the text of interest and have Trove save text markers to dynamically extract the 
-        text as a desciprion. This would also support future text corrections.
+        The Trove interface ability to include a description for an article in a list or as an article comment is limited.
+        <ul>
+            <li>
+                <b>Article segmentation</b> of a newspaper page into articles can be too broad and an article can cover:
+                <ul>
+                    <li>
+                        Information for other persons. Especially births, deaths and marriages.
+                    </li>
+                    <li>
+                        Information on multiple events where only one is related to an ancestor.
+                    </li>
+                </ul>
+                See issue below re linking an article to multiple lists.
+            </li>
+            <li>
+                <b>Description field limitations</b> make them cumbersome to maintain:
+                <ul>
+                    <li>
+                        Initially I attempted to use the lists article description field to hold the text from the
+                        article that I wanted to refer to. This meant operating between two pages and it became cumbersome and
+                        hard to maintain, especially if article text was corrected after I had copied it.</br>
+                        It would be good if I could highlight the text of interest and have Trove save text markers to dynamically
+                        extract the text as a description. This would automatically support future text corrections.
+                    </li>
+                    <li>
+                        As there is only one description field per article in a list the creation of a short summary made maintaining
+                        the information in that field even more cumbersome.
+                    </li>
+                </ul>
+            </li>
+        </ul>
     </p>
     <h4>List Issues</h4>
     <p>
@@ -108,11 +147,11 @@
         <ul>
             <li>
                 <b>Linking an Article to Multiple Lists</b></br>
-                    Many articles have information that mentions more than one ancestor. Initially I created seperate lists
+                    Many articles have information that mention more than one ancestor. Initially I created seperate lists
                     for each ancestor and linked an article to multiple lists. This became unmanagable.</br>
                     It would be nice if I could use ancestor geneology information of relationships between people to create 
                     links between lists that represented these relationships. Then a link to one list of the primary ancestor 
-                    mentioned in the article can be accessed from any related individual
+                    mentioned in the article can be accessed from any related individual.
             </li>
             <li>
                 <b>Article order in a List</b></br>
@@ -124,7 +163,7 @@
             </li>
         </ul>
         The search issue was the initial impetus for creating this tool but it became clear that to share this information
-        a life story overview wouldbe more useful then sending a link to a Trove List
+        a life story overview would be more useful then sending a link to a Trove List
     </p>
     <h2>Tool Functionality</h2>
     <p>
