@@ -4,9 +4,8 @@ title: Home
 ---
 <section>
     <h2>Manual on How to use Lifestory</h2>
-
     <p>
-      These pages provide instructions on how to: 
+      Following are instructions on how to: 
     </p>
   <ul>
     <li>
@@ -40,6 +39,56 @@ title: Home
         Instructions for obtaining access to the
         Lifestory application.
     </p>
+    <p>
+        The Lifestory application uses the National Library of Australia (NLA) Trove application program interfaces (api)
+        to access a users Trove Lists.</br>
+        The NLA imposes strict limitations on how the digitised newspaper data in Trove can be accessed by these api's
+        and how the provided data can be used and stored externally.</br>
+        At this stage in the development of the Lifestory application this means that in addition to a Trove User Id to maintain 
+        lists, a Lifestory app user will need to sign a data agreement to get an api key and sign up at Auth0 to provide
+        authentication.
+    </p>
+    <ol>
+        <li>
+            <b>Trove User Id</b></br>
+            <a href="https://login.nla.gov.au/new/realms/troveservices/protocol/openid-connect/registrations">Trove Registration</a>
+        </li>
+        <li>
+            <b>Trove Data Agreement</b></br>
+            Use the Lifestory contact form to request a copy of the Trove Data Agreement  for the Lifestory application</br>
+            Read and understand the agreement before signing</br>
+            Access an application form to request an api key
+            <ol>
+                <li>
+                    Logon to Trove with your user id
+                </li>
+                <li>
+                    Top right of screen click your user id and select "My Profile"
+                </li>
+                <li>
+                    Click "Trove API"
+                </li>
+                <li>
+                    Click Please submit an application form
+                </li>
+                <li>
+                    Complete the form attaching the signed Trove Data Agreement
+                </li>
+            </ol>
+        </li>
+        <li>
+            <b>Trove Api Key</b><br>
+            Once NLA Trove has accepted the data agreement a Trove API key will be available at the foollowing links</br>
+            "My Profile" > "Trove API"</br>
+            This will be needed at step 99
+        </li>
+        <li>
+            <b>Auth0 Authentication</b></br>
+        </li>
+        <li>
+            <b>Lifestory Configuration</b></br>
+        </li>
+    </ol>
 
     <a href="#">Back to top</a>
 </section>
