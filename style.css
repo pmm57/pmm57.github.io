@@ -20,6 +20,16 @@ nav a {
     margin-right: 20px;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 section {
-    margin-top: 40px;
+    margin-bottom: 50px;
+    scroll-margin-top: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
