@@ -1,0 +1,80 @@
+---
+layout: default
+title: Contact
+---
+
+<section>
+    <h2>Contact</h2>
+
+    <p>
+        If you have questions about Lifestory,
+        would like assistance using the application,
+        please contact me using this form.
+    </p>
+
+    <form
+        action="https://formspree.io/f/mljnzyjv"
+        method="POST"
+    >
+
+        <p>
+            <label for="name">Your Name</label><br>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+            >
+        </p>
+
+        <p>
+            <label for="email">Email Address</label><br>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required
+            >
+        </p>
+
+        <p>
+            <label for="subject">Subject</label><br>
+
+            <select id="subject" name="subject">
+                <option value="General enquiry">
+                    General enquiry
+                </option>
+
+                <option value="Lifestory assistance">
+                    Lifestory assistance
+                </option>
+
+                <option value="Request Data Agreement">
+                    Request Data AGreement
+                </option>
+
+                <option value="Website feedback">
+                    Website feedback
+                </option>
+            </select>
+        </p>
+
+        <p>
+            <label for="message">Message</label><br>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="8"
+                required
+            ></textarea>
+        </p>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+</section>
